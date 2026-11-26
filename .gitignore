@@ -1,0 +1,7 @@
+# el ~/.gitignore_global ignora *.md: aquí se vuelven a admitir
+!*.md
+
+# credenciales: nunca deben publicarse (este repositorio es público)
+rclone.conf
+client_secret*.json
+.env
